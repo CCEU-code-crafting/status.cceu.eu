@@ -1,0 +1,19 @@
+{
+  "name": "status-cceu-eu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "issue-status dev",
+    "build": "issue-status build",
+    "preview": "issue-status preview"
+  },
+  "dependencies": {
+    "issue-status": "0.3.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "overrides": {
+    "postcss-selector-parser": "^6.1.5"
+  }
+}

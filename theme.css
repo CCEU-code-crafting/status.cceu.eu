@@ -1,0 +1,16 @@
+/* Fonts and details of the CCEU website, loaded after the defaults of issue-status. */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a {
+  color: #f2b233;
+}
+
+a:hover {
+  color: #ffd071;
+}
